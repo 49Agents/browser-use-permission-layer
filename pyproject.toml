@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "browser-agent-permissions"
 version = "0.1.0"
-description = "Human sign-off for risky browser actions taken by AI agents: free rules, a cheap model check, and pluggable approvers"
+description = "Browser use permission layer for agents: asks a human before risky browser actions like paying, sending, deleting or uploading"
 readme = "README.md"
 license = { text = "Unlicense" }
 requires-python = ">=3.10"

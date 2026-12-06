@@ -1,6 +1,6 @@
-# Browser Permission Layer
+# Browser Use Permission Layer for Agents
 
-**A human sign-off check in front of every browser action an AI agent takes.**
+Your AI agent browses freely, but asks before it pays, sends, deletes, uploads or accepts terms. Free rules settle most steps instantly, a cheap model check judges the rest, and you approve with one click. Works with Claude Code, MCP, Playwright and agent-browser.
 
 Agents that drive a browser mostly read, scroll and type. Now and then they press a button that can't be undone: *Place order*, *Send*, *Delete*, *Save changes*, *I agree*. This layer lets the safe steps through with no delay and stops the risky ones until a person says yes.
 
