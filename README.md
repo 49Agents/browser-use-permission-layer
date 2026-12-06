@@ -1,3 +1,5 @@
+![Browser use Permission Layer for agents](images/hero.png)
+
 # Browser Use Permission Layer for Agents
 
 Your AI agent browses freely, but asks before it pays, sends, deletes, uploads or accepts terms. Free rules settle most steps instantly, a cheap model check judges the rest, and you approve with one click. Works with Claude Code, MCP, Playwright and agent-browser.
