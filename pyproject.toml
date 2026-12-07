@@ -13,7 +13,7 @@ dependencies = []
 classifiers = ["License :: OSI Approved :: The Unlicense (Unlicense)", "Programming Language :: Python :: 3"]
 
 [project.urls]
-Homepage = "https://github.com/49Agents/browser-permission-layer"
+Homepage = "https://github.com/49Agents/browser-use-permission-layer"
 
 [project.optional-dependencies]
 playwright = ["playwright>=1.40"]

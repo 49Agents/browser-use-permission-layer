@@ -75,7 +75,7 @@ The layer also follows the page as the agent works. It remembers which element n
 Python 3.10 or newer. The core has no dependencies.
 
 ```bash
-pip install "browser-agent-permissions @ git+https://github.com/49Agents/browser-permission-layer@v0.1.0"
+pip install "browser-agent-permissions @ git+https://github.com/49Agents/browser-use-permission-layer@v0.1.0"
 ```
 
 It needs a [TypeSafe](https://docs.typesafe.ai) key for Jev. Without one, every step that isn't plainly safe asks you. Put the key in `~/.browser-agent-permissions/typesafe-api-key`, or:
